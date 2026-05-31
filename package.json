@@ -19,7 +19,7 @@
     "dotenv": "^16.4.5",
     "pg": "^8.19.0",
     "xlsx": "^0.18.5",
-    "yaml": "^2.4.1",
+    "yaml": "^2.8.3",
     "zod": "^3.23.8"
   },
   "optionalDependencies": {
